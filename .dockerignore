@@ -1,0 +1,13 @@
+.git
+.github
+node_modules
+dist
+data
+.venv
+**/__pycache__
+*.log
+.env*
+docs
+.ruff_cache
+backend/tests
+backend/requirements-test.txt
